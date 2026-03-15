@@ -1,0 +1,266 @@
+{
+  "system_status": "ACTIVE",
+  "last_updated": "2026-03-15T00:00:00Z",
+  "epics": [
+    {
+      "id": "COM-4",
+      "title": "Retail Extensions (Gas/Electronics/Jewelry/Hardware/Furniture)",
+      "repo": "webwaka-commerce",
+      "status": "IN_PROGRESS",
+      "assigned_to": "manus-instance-1",
+      "started_at": "2026-03-15T00:00:00Z",
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "LOG-2",
+      "title": "Parcel/Delivery (tracking, dispatch)",
+      "repo": "webwaka-logistics",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRO-1",
+      "title": "Legal Practice (cases, billing, NBA)",
+      "repo": "webwaka-professional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "CIV-1",
+      "title": "Church/NGO (members, donations)",
+      "repo": "webwaka-civic",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "CIV-2",
+      "title": "Political Party (hierarchy, dues)",
+      "repo": "webwaka-civic",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "CIV-3",
+      "title": "Elections/Campaigns (voting, volunteers)",
+      "repo": "webwaka-civic",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "INS-1",
+      "title": "Education (school mgmt, E-Learning, JAMB/WAEC)",
+      "repo": "webwaka-institutional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "INS-2",
+      "title": "Healthcare (hospital, pharmacy, NHIS/FHIR)",
+      "repo": "webwaka-institutional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "INS-3",
+      "title": "Hospitality (hotel bookings, housekeeping)",
+      "repo": "webwaka-institutional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "SRV-1",
+      "title": "Food/Beverage (restaurant POS, kitchen, delivery)",
+      "repo": "webwaka-services",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "FIN-1",
+      "title": "Core Banking & Wallets (Tier 1/2/3 KYC)",
+      "repo": "webwaka-fintech",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "FIN-2",
+      "title": "Payments/Transfers (NIBSS NIP, CBN NQR, Paystack)",
+      "repo": "webwaka-fintech",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "FIN-3",
+      "title": "Agency Banking (offline agent PWA, float mgmt)",
+      "repo": "webwaka-fintech",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "FIN-4",
+      "title": "Credit/Lending (scoring, micro-loans, BNPL)",
+      "repo": "webwaka-fintech",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "FIN-5",
+      "title": "Compliance (AML/CFT, ML fraud)",
+      "repo": "webwaka-fintech",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "LOG-1",
+      "title": "Ride-Hailing (drivers, pricing, tracking)",
+      "repo": "webwaka-logistics",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "LOG-3",
+      "title": "Fleet Management (maintenance, FRSC)",
+      "repo": "webwaka-logistics",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "RES-1",
+      "title": "Real Estate System (listings, agents)",
+      "repo": "webwaka-real-estate",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "RES-2",
+      "title": "Property Management (tenants, leases)",
+      "repo": "webwaka-real-estate",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "SRV-2",
+      "title": "Appointment Booking (spa, salon, tailoring)",
+      "repo": "webwaka-services",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "SRV-3",
+      "title": "Maintenance/Repair (auto, electronics)",
+      "repo": "webwaka-services",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRO-2",
+      "title": "Accounting (FIRS integration, ICAN)",
+      "repo": "webwaka-professional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRO-3",
+      "title": "Event Management (ticketing, vendors)",
+      "repo": "webwaka-professional",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRD-1",
+      "title": "Manufacturing (orders, SON)",
+      "repo": "webwaka-production",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRD-2",
+      "title": "Construction (projects, subcontractors)",
+      "repo": "webwaka-production",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    },
+    {
+      "id": "PRD-3",
+      "title": "Pharmaceuticals (batches, NAFDAC)",
+      "repo": "webwaka-production",
+      "status": "PENDING",
+      "assigned_to": null,
+      "started_at": null,
+      "completed_at": null,
+      "progress_percentage": 0
+    }
+  ]
+}
